@@ -1,0 +1,21 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Palumbo;Francesco;;;
+FN:Francesco Palumbo
+ORG:AUTOMOTOROZZANO SRL
+TITLE:Revisioni auto, moto, furgoni MCTC - Officina - Noleggio a lungo te
+ rmine
+TEL;TYPE=CELL,VOICE:+393395631976
+TEL;TYPE=WORK,VOICE:+390249662161
+TEL;TYPE=WORK,CELL,VOICE:+393318599757
+EMAIL;TYPE=INTERNET:francesco@motorozzano.it
+EMAIL;TYPE=WORK,INTERNET:revisionirozzano@gmail.com
+ADR;TYPE=WORK:;;Via Torquato Tasso 50;Rozzano;MI;;Italia
+URL:https://www.motorozzano.it
+X-SOCIALPROFILE;TYPE=instagram:https://www.instagram.com/automotorozzano
+X-SOCIALPROFILE;TYPE=facebook:https://www.facebook.com/automotorozzano
+NOTE:AUTOMOTOROZZANO SRL - Revisioni auto, moto, furgoni MCTC. Officina e
+  noleggio a lungo termine. Autorizzazione MCTC n.850 del 10/10/2023. Pre
+ nota la revisione: https://quirevisione.it/api/Centers/ViewPrenotazione?
+ id=7440
+END:VCARD
